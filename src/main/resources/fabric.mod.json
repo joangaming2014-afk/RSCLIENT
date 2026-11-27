@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "rsclient",
+  "version": "${version}",
+  "name": "RS Client",
+  "description": "Utility client with a Right Shift ClickGUI and a Base Finder.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.rsclient.Client"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
